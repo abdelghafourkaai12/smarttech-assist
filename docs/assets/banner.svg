@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Segoe UI,Arial,sans-serif">
+<style>
+.f{animation:fl 6s ease-in-out infinite}.g{animation:fl 8s ease-in-out -3s infinite}
+.p{stroke-dasharray:14 12;animation:d 2s linear infinite}
+.t{animation:in 1.2s ease-out both}.u{animation:in 1.2s ease-out .4s both}
+.b{animation:bl 1.4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px)}}
+@keyframes d{to{stroke-dashoffset:-52}}
+@keyframes in{from{opacity:0;transform:translateX(-30px)}}
+@keyframes bl{50%{opacity:.2}}
+</style>
+<rect width="1200" height="340" rx="24" fill="#0B3D2E"/>
+<circle class="f" cx="1080" cy="50" r="90" fill="#D81B6A" opacity=".25"/>
+<circle class="g" cx="640" cy="320" r="70" fill="#EEF6F1" opacity=".08"/>
+<path class="p" d="M0 295 H300 L340 255 L380 320 L420 295 H1200" fill="none" stroke="#D81B6A" stroke-width="3"/>
+<g class="t"><text x="70" y="130" font-size="68" font-weight="700" fill="#FFFFFF">SmartTech <tspan fill="#FF5C9D">Assist</tspan></text></g>
+<g class="u" fill="#EEF6F1"><text x="72" y="180" font-size="26">Support informatique intelligent pour les étudiants de l’EMSI</text>
+<text x="72" y="225" font-size="21" opacity=".8">Diagnostic IA guidé · Tickets priorisés · Rendez-vous · PDF</text></g>
+<g class="f"><rect x="900" y="80" width="220" height="140" rx="14" fill="#EEF6F1"/>
+<rect x="870" y="224" width="280" height="16" rx="8" fill="#EEF6F1"/>
+<path d="M975 150 l25 25 l50 -55" fill="none" stroke="#D81B6A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="b" cx="1100" cy="100" r="6" fill="#D81B6A"/></g>
+</svg>
