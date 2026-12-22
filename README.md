@@ -27,6 +27,21 @@ devis de pièces et suivi complet des réparations.
 > de remplacement, après présentation d'un devis et accord explicite. Aucune
 > pièce n'est remplacée sans son approbation.
 
+## Aperçu
+
+<div align="center">
+
+<a href="docs/demo.mp4"><img src="docs/screenshots/student/01-home.png" width="260" alt="Voir la démo vidéo"></a>
+
+<a href="docs/demo.mp4"><img src="https://img.shields.io/badge/▶_Voir_la_vidéo_démo-D81B6A?style=for-the-badge" alt="Voir la vidéo démo"></a>
+
+<table>
+<tr><td align="center" width="25%"><img src="docs/screenshots/student/02-diagnostic.png" width="100%" alt="Diagnostic IA"><br><sub><b>Diagnostic IA</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/student/04-ticket-detail.png" width="100%" alt="Suivi du ticket"><br><sub><b>Suivi du ticket</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/student/06-pc-health.png" width="100%" alt="Santé du PC"><br><sub><b>Santé du PC</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/student/09-dark-home.png" width="100%" alt="Mode sombre"><br><sub><b>Mode sombre</b></sub></td></tr>
+<tr><td align="center" width="25%"><img src="docs/screenshots/technician/01-dashboard.png" width="100%" alt="Technicien"><br><sub><b>Technicien</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/technician/02-queue.png" width="100%" alt="File priorisée"><br><sub><b>File priorisée</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/admin/01-dashboard.png" width="100%" alt="Administrateur"><br><sub><b>Administrateur</b></sub></td><td align="center" width="25%"><img src="docs/screenshots/admin/02-stats.png" width="100%" alt="Statistiques"><br><sub><b>Statistiques</b></sub></td></tr>
+</table>
+
+</div>
+
 ## Vidéo de démonstration
 
 [▶ Voir la démo complète (2 min 13, enregistrement réel)](docs/demo.mp4) —
